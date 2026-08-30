@@ -955,7 +955,8 @@ var __Html5QrcodeLibrary__;(()=>{var t={449:function(t,e,r){!function(t){"use st
         document.addEventListener('visibilitychange', visibilityHandler);
 
         function tryScheme(schemeUrl) {
-            if (typeof NativeBridge !== 'undefined' || (typeof Android !== 'undefined' && Android)) {
+            if (typeof NativeBridge !== 'undefined' || (typeof Android !== 'undefined' && Android) || /iphone|ipad|ipod/i.test(navigator.userAgent)) {
+                // 原生桥 / 安卓 / iOS 统一用顶层跳转：iOS 会可靠弹出「在支付宝/淘宝/天猫中打开」确认框
                 window.location.href = schemeUrl;
             } else {
                 const iframe = document.createElement('iframe');
@@ -994,7 +995,8 @@ var __Html5QrcodeLibrary__;(()=>{var t={449:function(t,e,r){!function(t){"use st
         document.addEventListener('visibilitychange', visibilityHandler);
 
         function tryScheme(schemeUrl) {
-            if (typeof NativeBridge !== 'undefined' || (typeof Android !== 'undefined' && Android)) {
+            if (typeof NativeBridge !== 'undefined' || (typeof Android !== 'undefined' && Android) || /iphone|ipad|ipod/i.test(navigator.userAgent)) {
+                // 原生桥 / 安卓 / iOS 统一用顶层跳转：iOS 会可靠弹出「在支付宝/淘宝/天猫中打开」确认框
                 window.location.href = schemeUrl;
             } else {
                 const iframe = document.createElement('iframe');
@@ -1055,7 +1057,8 @@ var __Html5QrcodeLibrary__;(()=>{var t={449:function(t,e,r){!function(t){"use st
         document.addEventListener('visibilitychange', visibilityHandler);
 
         function tryScheme(schemeUrl) {
-            if (typeof NativeBridge !== 'undefined' || (typeof Android !== 'undefined' && Android)) {
+            if (typeof NativeBridge !== 'undefined' || (typeof Android !== 'undefined' && Android) || /iphone|ipad|ipod/i.test(navigator.userAgent)) {
+                // 原生桥 / 安卓 / iOS 统一用顶层跳转：iOS 会可靠弹出「在支付宝/淘宝/天猫中打开」确认框
                 window.location.href = schemeUrl;
             } else {
                 const iframe = document.createElement('iframe');
